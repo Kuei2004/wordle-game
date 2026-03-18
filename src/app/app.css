@@ -1,0 +1,37 @@
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+  font-family: 'Clear Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+
+header h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  letter-spacing: 0.2rem;
+  border-bottom: 1px solid #d3d6da;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.message {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.new-game {
+  margin: 10px 0;
+  padding: 10px 20px;
+  background-color: #6aaa64;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.new-game:hover {
+  background-color: #538d4e;
+}

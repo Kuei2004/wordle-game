@@ -1,0 +1,13 @@
+<div class="keyboard">
+  @for (row of rows; track $index) {
+    <div class="keyboard-row">
+      @for (key of row; track $index) {
+        <button
+          [class]="'key ' + (game.letterStates[key] || 'unused') + (key === 'ENTER' || key === '⌫' ? ' wide' : '')"
+          (click)="press(key)">
+          {{ key }}
+        </button>
+      }
+    </div>
+  }
+</div>
